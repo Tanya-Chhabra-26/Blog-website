@@ -81,7 +81,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t mt-8 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-sm text-muted-foreground">© 2024 LifeStyle Blog. Crafted with love and inspiration.</p>
+          <p className="text-sm text-muted-foreground">© 2025 LifeStyle Blog. Crafted with love and inspiration by Tanya Chhabra!.</p>
           <p className="text-xs text-muted-foreground">Built with Next.js & TypeScript</p>
         </div>
       </div>
